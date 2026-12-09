@@ -1,0 +1,19 @@
+.inline-cite {
+  color: var(--mantine-color-text, #0f172a);
+}
+
+.inline-cite--missing {
+  color: #dc2626;
+  font-weight: 600;
+}
+
+.inline-cite__link {
+  color: inherit;
+  text-decoration: none;
+  border-bottom: 1px dotted var(--mantine-color-dimmed, #64748b);
+}
+
+.inline-cite__link:hover {
+  color: var(--mantine-color-blue-6, #228be6);
+  border-bottom-color: currentColor;
+}

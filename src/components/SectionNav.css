@@ -1,0 +1,39 @@
+.section-nav {
+  border: 1px solid var(--mantine-color-gray-3, #dee2e6);
+  border-radius: var(--mantine-radius-md, 8px);
+  padding: 0.85rem 1.25rem;
+  margin-bottom: 1.75rem;
+  background-color: var(--mantine-color-body, #ffffff);
+}
+
+.section-nav__label {
+  margin: 0 0 0.5rem 0;
+  font-size: 0.75rem;
+  font-weight: 700;
+  text-transform: uppercase;
+  letter-spacing: 0.05em;
+  color: var(--mantine-color-dimmed, #868e96);
+}
+
+.section-nav__list {
+  margin: 0;
+  padding-left: 1.25rem;
+  display: flex;
+  flex-direction: column;
+  gap: 0.4rem;
+}
+
+.section-nav__item::marker {
+  color: var(--mantine-color-dimmed, #868e96);
+}
+
+.section-nav__link {
+  color: var(--mantine-color-blue-6, #228be6);
+  text-decoration: none;
+  font-size: 0.95rem;
+  font-weight: 500;
+}
+
+.section-nav__link:hover {
+  text-decoration: underline;
+}

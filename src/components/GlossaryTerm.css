@@ -1,0 +1,29 @@
+.glossary-term-trigger {
+  color: var(--mantine-color-blue-7, #1c7ed6);
+  border-bottom: 1px dashed var(--mantine-color-blue-5, #339af0);
+  cursor: help;
+  font-weight: 500;
+}
+
+.glossary-term-trigger:hover {
+  background-color: var(--mantine-color-blue-0, #e7f5ff);
+}
+
+.glossary-term-trigger--missing {
+  color: #dc2626;
+  border-bottom-color: #dc2626;
+}
+
+.glossary-popover__title {
+  margin: 0 0 0.35rem 0;
+  font-size: 0.95rem;
+  font-weight: 700;
+  color: var(--mantine-color-text, #0f172a);
+}
+
+.glossary-popover__definition {
+  margin: 0;
+  font-size: 0.875rem;
+  line-height: 1.55;
+  color: #334155;
+}

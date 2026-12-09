@@ -1,0 +1,9 @@
+.page-link {
+  color: var(--mantine-color-blue-6, #228be6);
+  text-decoration: none;
+  font-weight: 500;
+}
+
+.page-link:hover {
+  text-decoration: underline;
+}

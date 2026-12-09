@@ -1,0 +1,36 @@
+.page-section {
+  margin-top: 2rem;
+  scroll-margin-top: 84px;
+  overflow: auto;
+}
+
+.page-section__title {
+  margin-bottom: 0.75rem;
+}
+
+.page-section p {
+  margin: 0 0 1rem 0;
+  line-height: 1.7;
+}
+
+.page-section p:last-child {
+  margin-bottom: 0;
+}
+
+.page-section ul,
+.page-section ol {
+  margin: 0 0 1rem 0;
+  padding-left: 1.5rem;
+  line-height: 1.7;
+}
+
+.page-section li {
+  margin-bottom: 0.35rem;
+}
+
+.page-section h3 {
+  margin: 1.5rem 0 0.5rem 0;
+  font-size: 1.15rem;
+  font-weight: 700;
+  color: var(--mantine-color-text, #0f172a);
+}

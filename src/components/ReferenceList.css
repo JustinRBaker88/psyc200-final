@@ -1,0 +1,21 @@
+.reference-section {
+  margin-top: 2.5rem;
+  padding-top: 1rem;
+}
+
+.reference-section--standalone {
+  margin-top: 0;
+  padding-top: 0;
+}
+
+.reference-empty {
+  color: var(--mantine-color-dimmed, #64748b);
+  font-style: italic;
+}
+
+.apa-entry {
+  padding-left: 0.5in;
+  text-indent: -0.5in;
+  line-height: 2;
+  margin: 0;
+}

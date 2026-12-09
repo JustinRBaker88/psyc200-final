@@ -1,0 +1,38 @@
+.glossary-page__intro {
+  margin-bottom: 1.5rem;
+  color: var(--mantine-color-dimmed, #64748b);
+}
+
+.glossary-list {
+  display: flex;
+  flex-direction: column;
+  gap: 1rem;
+}
+
+.glossary-item {
+  padding: 1rem 1.25rem;
+  border: 1px solid var(--mantine-color-gray-3, #dee2e6);
+  border-radius: var(--mantine-radius-md, 8px);
+  background-color: var(--mantine-color-body, #ffffff);
+  scroll-margin-top: 84px;
+}
+
+.glossary-item__term {
+  margin: 0 0 0.4rem 0;
+  font-size: 1.05rem;
+  font-weight: 700;
+  color: var(--mantine-color-text, #0f172a);
+}
+
+.glossary-item__definition {
+  margin: 0;
+  line-height: 1.65;
+  color: #334155;
+}
+
+.glossary-item__blockquote {
+  margin: 0.25rem 0 0 0;
+  padding-left: 0.5in;
+  line-height: 1.65;
+  color: #334155;
+}
